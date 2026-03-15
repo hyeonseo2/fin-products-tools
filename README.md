@@ -1,10 +1,12 @@
-# Fin Products Tools
+# Fin Products Tools (금융상품 조회 MCP·CLI 도구)
 
-Python toolkit that wraps FSS Open APIs via **both** CLI and MCP.
+**[금융감독원 금융상품한눈에 Open API](https://finlife.fss.or.kr/finlife/main/contents.do?menuNo=700029)를 기반으로 금융상품을 조회하는 MCP·CLI 도구입니다.**    
+**예적금, 연금저축, 주택담보대출, 전세자금대출, 개인신용대출 데이터를 일관된 MCP 및 CLI 인터페이스로 조회할 수 있습니다.**
 
-It is explicitly a **data-access** layer, not a finance recommendation system.
+Fin Products Tools is an MCP/CLI tool for querying financial product datasets based on [FSS Open APIs](https://finlife.fss.or.kr/finlife/main/contents.do?menuNo=700029).    
+It provides a consistent MCP and CLI interface for these financial product datasets.
 
-## Architecture (shared core)
+## Architecture
 
 - **Client**: `src/fss_tools/clients/fss_client.py`
 - **Service/normalization**: `src/fss_tools/services/data_service.py`
