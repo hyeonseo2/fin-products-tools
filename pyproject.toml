@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=65", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fin-products-tools"
+version = "0.1.0"
+description = "CLI + MCP wrappers for FSS Open API data access"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "OpenClaw User"}]
+dependencies = [
+  "typer>=0.12,<0.13",
+  "click>=8.1,<8.2",
+  "pydantic>=2.9",
+  "requests>=2.32",
+  "mcp>=1.0"
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+  "python-dotenv>=1.0"
+]
+
+[project.scripts]
+fin-products = "fss_tools.cli.main:app"
+fin-products-mcp = "fss_tools.mcp.server:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+addopts = "-q"
