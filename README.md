@@ -89,7 +89,7 @@ fin-products-mcp
       "command": "/bin/bash",
       "args": [
         "-lc",
-        "cd /home/g0525yhs/fin-products-tools && source .venv/bin/activate && export FSS_API_KEY=YOUR_API_KEY && fin-products-mcp"
+        "cd /path/to/fin-products-tools && source .venv/bin/activate && export FSS_API_KEY=YOUR_API_KEY && fin-products-mcp"
       ]
     }
   }
